@@ -30,6 +30,26 @@
 
 [Pitch Galaxy](https://github.com/chanda-mandisa/Pitch_Galaxy)
 
+[Safe Space Chat](https://github.com/chanda-mandisa/Safe_Space_Chat)
+
+[SciSearch](https://github.com/chanda-mandisa/SciSearch)
+
+[SmartBook](https://github.com/chanda-mandisa/SmartBook)
+
+[Swot Team](https://github.com/chanda-mandisa/SWOT_Team)
+
+[The Woodcutter](https://github.com/chanda-mandisa/The_Woodcutter)
+
+[Trades of Jack](https://github.com/chanda-mandisa/Trades_of_Jack)
+
+[UniRide](https://github.com/chanda-mandisa/UniRide)
+
+[uToll](https://github.com/chanda-mandisa/uToll)
+
+[What Can I Eat](https://github.com/chanda-mandisa/What_Can_I_Eat)
+
+[WorldBox Logistics](https://github.com/chanda-mandisa/WorldBox_Logistics)
+
 
 ## Business Toolkit
 
