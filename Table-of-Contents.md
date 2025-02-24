@@ -1,5 +1,3 @@
-# Welcome to the Business_Ideas wiki!
-
 ## Business Ideas
 
 [Aeon Pop](https://github.com/chanda-mandisa/Aeon_Pop)
